@@ -1,0 +1,31 @@
+<style>
+    /* ... (CSS hafa rehetra tsy niova) ... */
+
+    .header {
+        /* ... (Efa tsara: background, padding, box-shadow) */
+        display: flex;
+        justify-content: space-between; /* Mitazona ny Logo sy ny Nav mifanalavitra */
+        align-items: center;
+        /* ... */
+    }
+    
+    .nav {
+        /* Ampiana flexbox eto mba hifehezana ny elanelana */
+        display: flex;
+        gap: 15px; /* Elanelana 15px eo anelanelan'ny bokotra rehetra */
+        align-items: center;
+    }
+    .nav a {
+        /* Noesorina ny margin-left teo aloha mba hialana amin'ny duplication an'ny elanelana */
+        /* Natao ho padding daholo ny elanelana anatiny */
+        color: white;
+        text-decoration: none;
+        font-weight: 400;
+        padding: 10px 18px; /* Natao malalaka kokoa ny bokotra */
+        border-radius: 6px;
+        transition: all 0.3s;
+        cursor: pointer;
+        /* margin-left: 25px; <--- NOESORINA ITY TEBOKA ITY */
+    }
+    /* ... (CSS hafa rehetra tsy niova) ... */
+</style>
